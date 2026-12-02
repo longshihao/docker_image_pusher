@@ -26,5 +26,5 @@
 #redis:7-alpine
 #redis:6.0.18-alpine3.17
 #sonatype/nexus3:3.96.4
-docker.elastic.co/elasticsearch/elasticsearch:7.10.0
+#docker.elastic.co/elasticsearch/elasticsearch:7.10.0
 docker.elastic.co/kibana/kibana:7.10.0
